@@ -6,13 +6,27 @@
 <atom:link href="https://gokhan-c.github.io/bti-system/feed.xml" rel="self" type="application/rss+xml"/>
 <description>AB, ABD, Kanada ve Türkiye bağlayıcı tarife kararlarının günlük özeti.</description>
 <language>tr</language>
-<lastBuildDate>Sat, 28 Nov 2026 15:35:30 -0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 07:41:06 -0000</lastBuildDate>
 <item>
-<title>28 Kasım 2026 — 1 yeni tarife kararı (AB 1)</title>
+<title>28 Kasım 2026 — 31 yeni tarife kararı (AB 31)</title>
 <link>https://gokhan-c.github.io/bti-system/#g=2026-11-28</link>
 <guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-28</guid>
 <pubDate>Fri, 27 Nov 2026 21:00:00 -0000</pubDate>
-<description>En çok karar çıkan fasıllar: 03 Balıklar ve su ürünleri (1)</description>
+<description>En çok karar çıkan fasıllar: 85 Elektrikli makine ve cihazlar (8) · 84 Makineler ve mekanik cihazlar (7) · 94 Mobilyalar ve aydınlatma cihazları (5) · 90 Optik, ölçü ve tıbbi cihazlar (4) · 87 Motorlu kara taşıtları (2)</description>
+</item>
+<item>
+<title>27 Kasım 2026 — 18 yeni tarife kararı (TR 18)</title>
+<link>https://gokhan-c.github.io/bti-system/#g=2026-11-27</link>
+<guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-27</guid>
+<pubDate>Thu, 26 Nov 2026 21:00:00 -0000</pubDate>
+<description>En çok karar çıkan fasıllar: 85 Elektrikli makine ve cihazlar (9) · 95 Oyuncaklar ve spor malzemeleri (4) · 94 Mobilyalar ve aydınlatma cihazları (2) · 40 Kauçuk ve mamulleri (1) · 61 Örme giyim eşyası (1)</description>
+</item>
+<item>
+<title>26 Kasım 2026 — 3 yeni tarife kararı (TR 3)</title>
+<link>https://gokhan-c.github.io/bti-system/#g=2026-11-26</link>
+<guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-26</guid>
+<pubDate>Wed, 25 Nov 2026 21:00:00 -0000</pubDate>
+<description>En çok karar çıkan fasıllar: 39 Plastikler ve mamulleri (2) · 63 Diğer hazır eşya, kullanılmış giysiler (1)</description>
 </item>
 <item>
 <title>25 Kasım 2026 — 2 yeni tarife kararı (TR 2)</title>
@@ -90,20 +104,6 @@
 <guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-11</guid>
 <pubDate>Tue, 10 Nov 2026 21:00:00 -0000</pubDate>
 <description>En çok karar çıkan fasıllar: 97 Sanat eserleri ve antikalar (5) · 34 Sabunlar, yıkama müstahzarları (2) · 71 Kıymetli taşlar ve mücevherat (1)</description>
-</item>
-<item>
-<title>10 Kasım 2026 — 8 yeni tarife kararı (İNG 8)</title>
-<link>https://gokhan-c.github.io/bti-system/#g=2026-11-10</link>
-<guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-10</guid>
-<pubDate>Mon, 09 Nov 2026 21:00:00 -0000</pubDate>
-<description>En çok karar çıkan fasıllar: 42 Deri eşya ve saraciye (3) · 97 Sanat eserleri ve antikalar (3) · 39 Plastikler ve mamulleri (2)</description>
-</item>
-<item>
-<title>9 Kasım 2026 — 14 yeni tarife kararı (İNG 13 · TR 1)</title>
-<link>https://gokhan-c.github.io/bti-system/#g=2026-11-09</link>
-<guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-09</guid>
-<pubDate>Sun, 08 Nov 2026 21:00:00 -0000</pubDate>
-<description>En çok karar çıkan fasıllar: 39 Plastikler ve mamulleri (6) · 22 İçecekler ve alkollü içkiler (2) · 97 Sanat eserleri ve antikalar (2) · 19 Unlu mamuller (1) · 65 Başlıklar (1)</description>
 </item>
 </channel>
 </rss>
