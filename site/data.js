@@ -1,18 +1,18 @@
 window.BTI_DATA = {
- "generated_at": "2026-11-30 06:26",
- "today": "2026-11-30",
- "today_tr": "30 Kasım 2026",
- "today_en": "30 November 2026",
- "latest_date": "2026-11-28",
+ "generated_at": "2026-12-01 06:29",
+ "today": "2026-12-01",
+ "today_tr": "1 Aralık 2026",
+ "today_en": "1 December 2026",
+ "latest_date": "2026-11-30",
  "latest_is_today": false,
- "total_decisions": 6969,
- "total_days": 187,
+ "total_decisions": 6977,
+ "total_days": 188,
  "source_counts": {
   "eu": 5195,
   "us": 445,
-  "ca": 59,
+  "ca": 61,
   "uk": 840,
-  "tr": 430
+  "tr": 436
  },
  "chapters": [
   "02",
@@ -108,6 +108,119 @@ window.BTI_DATA = {
   "98"
  ],
  "days": [
+  {
+   "date": "2026-11-30",
+   "date_tr": "30 Kasım 2026",
+   "date_en": "30 November 2026",
+   "count": 6,
+   "sources": [
+    "tr"
+   ],
+   "decisions": [
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "848180590011",
+     "hs4": "8481",
+     "ref": "TR350000260076",
+     "date": "2026-11-30",
+     "title": "''Eastmed marka Tek Kullanımlık I.V. Akış Düzenleyici. Hastaya intravenöz (damar yolu) kanalıyla verilen serum, ilaç veya nütrisyon sıvılarının akış hızını manuel olarak ayarlamak ve kontrol altında tutmak amacıyla parenteral sıvı/infüzyon setlerine entegre edilerek kullanılan, ü…",
+     "gerekce": "\"Türk Gümrük Tarife Cetveli İzahnamesinin 8481 tarife pozisyonu açıklama notları, Tarife Yorumuna İlişkin Genel Kurallar 1, 6\"",
+     "title_o": "''Eastmed marka Tek Kullanımlık I.V. Akış Düzenleyici. Hastaya intravenöz (damar yolu) kanalıyla verilen serum, ilaç veya nütrisyon sıvılarının akış hızını manuel olarak ayarlamak ve kontrol altında tutmak amacıyla parenteral sıvı/infüzyon setlerine entegre edilerek kullanılan, ü…",
+     "gerekce_o": "\"Türk Gümrük Tarife Cetveli İzahnamesinin 8481 tarife pozisyonu açıklama notları, Tarife Yorumuna İlişkin Genel Kurallar 1, 6\"",
+     "lang": "TR",
+     "url": "tr/TR350000260076.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "391733000000",
+     "hs4": "3917",
+     "ref": "TR350000260077",
+     "date": "2026-11-30",
+     "title": "''Medbar marka Uzatma Hattı. Sağlık kurumlarında (radyoloji, anestezi, yoğun bakım vb.) tanı veya tedavi amacıyla kullanılan, intravenöz (damar yolu) sıvı, ilaç veya kontrast maddelerin yüksek basınçlı enjektörler/infüzyon pompaları ile hasta arasındaki bağlantıyı uzatarak aktarı…",
+     "gerekce": "\"Türk Gümrük Tarife Cetveli İzahnamesinin 3917 tarife pozisyonu açıklama notları, Tarife Yorumuna İlişkin Genel Kurallar 1, 6\"",
+     "title_o": "''Medbar marka Uzatma Hattı. Sağlık kurumlarında (radyoloji, anestezi, yoğun bakım vb.) tanı veya tedavi amacıyla kullanılan, intravenöz (damar yolu) sıvı, ilaç veya kontrast maddelerin yüksek basınçlı enjektörler/infüzyon pompaları ile hasta arasındaki bağlantıyı uzatarak aktarı…",
+     "gerekce_o": "\"Türk Gümrük Tarife Cetveli İzahnamesinin 3917 tarife pozisyonu açıklama notları, Tarife Yorumuna İlişkin Genel Kurallar 1, 6\"",
+     "lang": "TR",
+     "url": "tr/TR350000260077.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "830210000019",
+     "hs4": "8302",
+     "ref": "TR350000260075",
+     "date": "2026-11-30",
+     "title": "\"A3400.21 kodlu Çift Açılım Makası. Çift açılım pencere sistemlerinde mevcut üst ve alt menteşelerle birlikte çalışan, pencerenin üst kısmında yer alan; açılma hareketini yönlendiren ve açılma açısını sınırlayan, bu yönüyle yönlendirme/sınırlama makası olarak görev yapan ve vasis…",
+     "gerekce": "\"Türk Gümrük Tarife Cetveli İzahnamesi’nin 8302 Tarife Pozisyonu Açıklama Notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6 \"",
+     "title_o": "\"A3400.21 kodlu Çift Açılım Makası. Çift açılım pencere sistemlerinde mevcut üst ve alt menteşelerle birlikte çalışan, pencerenin üst kısmında yer alan; açılma hareketini yönlendiren ve açılma açısını sınırlayan, bu yönüyle yönlendirme/sınırlama makası olarak görev yapan ve vasis…",
+     "gerekce_o": "\"Türk Gümrük Tarife Cetveli İzahnamesi’nin 8302 Tarife Pozisyonu Açıklama Notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6 \"",
+     "lang": "TR",
+     "url": "tr/TR350000260075.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "830210000019",
+     "hs4": "8302",
+     "ref": "TR350000260074",
+     "date": "2026-11-30",
+     "title": "\"A1206.18 kodlu Cephe Makası. Dışa açılır pencere sistemlerinde pencere kanadını kasaya bağlayan, kanadın taşınmasını ve açma/kapma hareketini sağlayan menteşe niteliğinde cephe makasıdır.\"",
+     "gerekce": "\"Türk Gümrük Tarife Cetveli İzahnamesi’nin 8302 Tarife Pozisyonu Açıklama Notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6 \"",
+     "title_o": "\"A1206.18 kodlu Cephe Makası. Dışa açılır pencere sistemlerinde pencere kanadını kasaya bağlayan, kanadın taşınmasını ve açma/kapma hareketini sağlayan menteşe niteliğinde cephe makasıdır.\"",
+     "gerekce_o": "\"Türk Gümrük Tarife Cetveli İzahnamesi’nin 8302 Tarife Pozisyonu Açıklama Notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6 \"",
+     "lang": "TR",
+     "url": "tr/TR350000260074.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "401512000011",
+     "hs4": "4015",
+     "ref": "TR160000260050",
+     "date": "2026-11-30",
+     "title": "Eşya EN 455-1(sızdırmazlık testi) veya eşdeğeri ile EN 455-2(yırtılmazlık testi) veya eşdeğerine uygun, kopma kuvveti F>6N olan, gönderilen beden değeri ile uygun boyutlarda nitril eldivendir.",
+     "gerekce": "Türk Gümrük Tarife Cetveli ve İzahnamesi VII. Bölüm Notları, 40. Fasıl Genel Açıklama Notları, 40.15 Tarife Pozisyon Notları, Tarifenin Yorumu ile ilgili Genel Kurallar (1) ve (6), Gümrükler Genel Müdürlüğünün 2010/47 sa…",
+     "title_o": "Eşya EN 455-1(sızdırmazlık testi) veya eşdeğeri ile EN 455-2(yırtılmazlık testi) veya eşdeğerine uygun, kopma kuvveti F>6N olan, gönderilen beden değeri ile uygun boyutlarda nitril eldivendir.",
+     "gerekce_o": "Türk Gümrük Tarife Cetveli ve İzahnamesi VII. Bölüm Notları, 40. Fasıl Genel Açıklama Notları, 40.15 Tarife Pozisyon Notları, Tarifenin Yorumu ile ilgili Genel Kurallar (1) ve (6), Gümrükler Genel Müdürlüğünün 2010/47 sa…",
+     "lang": "TR",
+     "url": "tr/TR160000260050.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "401512000011",
+     "hs4": "4015",
+     "ref": "TR160000260049",
+     "date": "2026-11-30",
+     "title": "EN 455-1(sızdırmazlık testi) veya eşdeğeri ile EN 455-2(yırtılmazlık testi) veya eşdeğerine uygun, kopma kuvveti F>6N olan,gönderilen beden değeri ile uygun boyutlarda nitril eldivendir.",
+     "gerekce": "Türk Gümrük Tarife Cetveli ve İzahnamesi VII. Bölüm Notları, 40. Fasıl Genel Açıklama Notları, 40.15 Tarife Pozisyon Notları, Tarifenin Yorumu ile ilgili Genel Kurallar (1) ve (6), Gümrükler Genel Müdürlüğünün 2010/47 sa…",
+     "title_o": "EN 455-1(sızdırmazlık testi) veya eşdeğeri ile EN 455-2(yırtılmazlık testi) veya eşdeğerine uygun, kopma kuvveti F>6N olan,gönderilen beden değeri ile uygun boyutlarda nitril eldivendir.",
+     "gerekce_o": "Türk Gümrük Tarife Cetveli ve İzahnamesi VII. Bölüm Notları, 40. Fasıl Genel Açıklama Notları, 40.15 Tarife Pozisyon Notları, Tarifenin Yorumu ile ilgili Genel Kurallar (1) ve (6), Gümrükler Genel Müdürlüğünün 2010/47 sa…",
+     "lang": "TR",
+     "url": "tr/TR160000260049.html"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "date_tr": "28 Kasım 2026",
@@ -4806,12 +4919,30 @@ window.BTI_DATA = {
    "date": "2026-11-02",
    "date_tr": "2 Kasım 2026",
    "date_en": "2 November 2026",
-   "count": 22,
+   "count": 23,
    "sources": [
+    "ca",
     "tr",
     "uk"
    ],
    "decisions": [
+    {
+     "source": "ca",
+     "source_label": "Kanada (CBSA)",
+     "color": "#D34040",
+     "flag": "🇨🇦",
+     "origin": "Kanada",
+     "hs": "2008.97.90.00",
+     "hs4": "2008",
+     "ref": "8000016020",
+     "date": "2026-11-02",
+     "title": "&&The “Bob Snail Apple Strawberry Fruit & Cashew Bar, 35g” is an individually packaged, ready-to-eat, rectangular snack bar designed for human consumption. The product is composed of 68% fruit (54.4% apple and 13.6% strawberry), 30% nuts (22% standard cashews and 8% roasted cashe…",
+     "gerekce": "&&Section 10 of the Customs Tariff directs that classification of imported goods shall be determined in accordance with the General Rules for the Interpretation of the Harmonized System and the Canadian Rules set out in …",
+     "title_o": "&&The “Bob Snail Apple Strawberry Fruit & Cashew Bar, 35g” is an individually packaged, ready-to-eat, rectangular snack bar designed for human consumption. The product is composed of 68% fruit (54.4% apple and 13.6% strawberry), 30% nuts (22% standard cashews and 8% roasted cashe…",
+     "gerekce_o": "&&Section 10 of the Customs Tariff directs that classification of imported goods shall be determined in accordance with the General Rules for the Interpretation of the Harmonized System and the Canadian Rules set out in …",
+     "lang": "EN",
+     "url": "https://ccp-pcc.cbsa-asfc.cloud-nuage.canada.ca/en/national-rulings/national-rulings-details/8000016020"
+    },
     {
      "source": "uk",
      "source_label": "İngiltere (HMRC)",
@@ -5408,7 +5539,7 @@ window.BTI_DATA = {
    "date": "2026-10-29",
    "date_tr": "29 Ekim 2026",
    "date_en": "29 October 2026",
-   "count": 4,
+   "count": 5,
    "sources": [
     "ca",
     "uk"
@@ -5481,6 +5612,23 @@ window.BTI_DATA = {
      "gerekce_o": "&&Section 10 of the Customs Tariff directs that classification of imported goods shall be determined in accordance with the General Rules for the Interpretation of the Harmonized System and the Canadian Rules set out in …",
      "lang": "EN",
      "url": "https://ccp-pcc.cbsa-asfc.cloud-nuage.canada.ca/en/national-rulings/national-rulings-details/8000016019"
+    },
+    {
+     "source": "ca",
+     "source_label": "Kanada (CBSA)",
+     "color": "#D34040",
+     "flag": "🇨🇦",
+     "origin": "Kanada",
+     "hs": "2008.97.90.00",
+     "hs4": "2008",
+     "ref": "8000016036",
+     "date": "2026-10-29",
+     "title": "&&The “Bob Snail Fruit & Cashew Bar – Apple-Blueberry, 35 g” is a rectangular fruit and cashew snack bar for retail sale and human consumption. The composition of the good is 54.4% Apple, 13.6% Blueberry, 22% Cashew, 8% Roasted Cashews and 2% Quinoa crisps. The fruit raw material…",
+     "gerekce": "&&Section 10 of the Customs Tariff directs that classification of imported goods shall be determined in accordance with the General Rules for the Interpretation of the Harmonized System and the Canadian Rules set out in …",
+     "title_o": "&&The “Bob Snail Fruit & Cashew Bar – Apple-Blueberry, 35 g” is a rectangular fruit and cashew snack bar for retail sale and human consumption. The composition of the good is 54.4% Apple, 13.6% Blueberry, 22% Cashew, 8% Roasted Cashews and 2% Quinoa crisps. The fruit raw material…",
+     "gerekce_o": "&&Section 10 of the Customs Tariff directs that classification of imported goods shall be determined in accordance with the General Rules for the Interpretation of the Harmonized System and the Canadian Rules set out in …",
+     "lang": "EN",
+     "url": "https://ccp-pcc.cbsa-asfc.cloud-nuage.canada.ca/en/national-rulings/national-rulings-details/8000016036"
     }
    ]
   },

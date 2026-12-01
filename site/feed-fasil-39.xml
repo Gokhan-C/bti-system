@@ -6,7 +6,14 @@
 <atom:link href="https://gokhan-c.github.io/bti-system/feed-fasil-39.xml" rel="self" type="application/rss+xml"/>
 <description>Fasıl 39 (Plastikler ve mamulleri) altındaki yeni tarife kararları.</description>
 <language>tr</language>
-<lastBuildDate>Mon, 30 Nov 2026 03:26:50 -0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 03:29:56 -0000</lastBuildDate>
+<item>
+<title>391733000000 — ''Medbar marka Uzatma Hattı. Sağlık kurumlarında (radyoloji, anestezi, yoğun bakım vb.) tanı ve</title>
+<link>https://gokhan-c.github.io/bti-system/tr/TR350000260077.html</link>
+<guid isPermaLink="false">TR350000260077|39</guid>
+<pubDate>Sun, 29 Nov 2026 21:00:00 -0000</pubDate>
+<description>[TR] Türkiye (BTB) · 30 Kasım 2026 — "Türk Gümrük Tarife Cetveli İzahnamesinin 3917 tarife pozisyonu açıklama notları, Tarife Yorumuna İlişkin Genel Kurallar 1, 6"</description>
+</item>
 <item>
 <title>392690979029 — 150.06.086 kodlu, Anestezi Ventilasyon Devresindeki Filtrede Kullanılan Sünger. 54,4 mm çapında</title>
 <link>https://gokhan-c.github.io/bti-system/tr/TR350000260073.html</link>
@@ -419,13 +426,6 @@
 <guid isPermaLink="false">TR350000260061|39</guid>
 <pubDate>Sun, 25 Oct 2026 21:00:00 -0000</pubDate>
 <description>[TR] Türkiye (BTB) · 26 Ekim 2026 — Türk Gümrük Tarife Cetveli İzahnamesi’nin 3917 tarife pozisyonu açıklama notları, İzmir Laboratuvar Müdürlüğünün 14.10.2026 tarihli 3526BTB0599 sayılı Analiz Raporu ve Tarife Yorumuna İlişkin Genel Kurallar 1,6</description>
-</item>
-<item>
-<title>391740000019 — 03-090-EIF kodlu, "dirsek tipi" rezistans telleri döşeli ve terminal pimleri bulunan soket/seme</title>
-<link>https://gokhan-c.github.io/bti-system/tr/TR350000260062.html</link>
-<guid isPermaLink="false">TR350000260062|39</guid>
-<pubDate>Sun, 25 Oct 2026 21:00:00 -0000</pubDate>
-<description>[TR] Türkiye (BTB) · 26 Ekim 2026 — Türk Gümrük Tarife Cetveli İzahnamesi’nin 3917 tarife pozisyonu açıklama notları, İzmir Laboratuvar Müdürlüğünün 14.10.2026 tarihli 3526BTB0601 sayılı Analiz Raporu ve Tarife Yorumuna İlişkin Genel Kurallar 1,6</description>
 </item>
 </channel>
 </rss>
