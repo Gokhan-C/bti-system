@@ -6,7 +6,14 @@
 <atom:link href="https://gokhan-c.github.io/bti-system/feed-fasil-84.xml" rel="self" type="application/rss+xml"/>
 <description>Fasıl 84 (Makineler ve mekanik cihazlar) altındaki yeni tarife kararları.</description>
 <language>tr</language>
-<lastBuildDate>Fri, 04 Dec 2026 03:04:15 -0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 03:06:33 -0000</lastBuildDate>
+<item>
+<title>841510100000 — YAT VE TEKNELER İÇİN KLİMA SİSTEMİ</title>
+<link>https://gokhan-c.github.io/bti-system/tr/TR160000260051.html</link>
+<guid isPermaLink="false">TR160000260051|84</guid>
+<pubDate>Thu, 03 Dec 2026 21:00:00 -0000</pubDate>
+<description>[TR] Türkiye (BTB) · 4 Aralık 2026 — TRB160000260041 numaralı BTB başvurusuna konu eşyanın, Tarifenin Yorumu ile İlgili Genel Kurallar (1) ve (6), Gümrük Genel Tebliği (Gümrük Tarife Cetveli İzahnamesi) (Seri No:4), Türk Gümrük Tarife Cetveli ve İzahnamesi …</description>
+</item>
 <item>
 <title>848190000009 — "08101421E model Valf Plakası Taslağı. Hidrolik valf düzeninde kullanılmak üzere talaşlı imalat</title>
 <link>https://gokhan-c.github.io/bti-system/tr/TR350000260078.html</link>
@@ -419,13 +426,6 @@
 <guid isPermaLink="false">ITBTI2026-0611|84</guid>
 <pubDate>Mon, 14 Sep 2026 21:00:00 -0000</pubDate>
 <description>[AB] Avrupa Birliği (EBTI) · 15 Eylül 2026 — Regole generali per l'interpretazione della nomenclatura combinata nn. 1 e 6; testo delle voci della nomenclaturacombinata 8402, 8402 90, 8402 90 00, 8402 90 00 00.Nota 2 B) Sezione XVI della NCNote esplicative del siste…</description>
-</item>
-<item>
-<title>84029000 — Corpi cilindrici (Drums) destinati a un Generatore di Vapore a Recupero di Calore (GVR/HRSG), avent</title>
-<link>https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&amp;Lang=en&amp;reference=ITBTI2026-0609</link>
-<guid isPermaLink="false">ITBTI2026-0609|84</guid>
-<pubDate>Mon, 14 Sep 2026 21:00:00 -0000</pubDate>
-<description>[AB] Avrupa Birliği (EBTI) · 15 Eylül 2026 — Regole generali per l’interpretazione della nomenclatura combinata 1 e 6. Testo dei codici della NC: 8402, 8402 90, 8402 90 00, 8402 90 00 00.Nota 2 b) alla Sezione XVI della NcNesa relative alla voce 8402</description>
 </item>
 </channel>
 </rss>
