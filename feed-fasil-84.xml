@@ -6,7 +6,21 @@
 <atom:link href="https://gokhan-c.github.io/bti-system/feed-fasil-84.xml" rel="self" type="application/rss+xml"/>
 <description>Fasıl 84 (Makineler ve mekanik cihazlar) altındaki yeni tarife kararları.</description>
 <language>tr</language>
-<lastBuildDate>Mon, 07 Dec 2026 03:18:17 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 03:05:40 -0000</lastBuildDate>
+<item>
+<title>842541000000 — Lift QTY – 240SE. 4.000 kg'a kadar binek ve hafif ticari araçların alt bakım ve onarımı için ha</title>
+<link>https://gokhan-c.github.io/bti-system/tr/TR350000260082.html</link>
+<guid isPermaLink="false">TR350000260082|84</guid>
+<pubDate>Sun, 06 Dec 2026 21:00:00 -0000</pubDate>
+<description>[TR] Türkiye (BTB) · 7 Aralık 2026 — Türk Gümrük Tarife Cetveli İzahnamesi’nin 8425 tarife pozisyonu açıklama notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6</description>
+</item>
+<item>
+<title>842541000000 — SCISOR LIFT TG – ML30D. Otomotiv servislerinde araçların alt takımlarına ve lastiklerine kolayc</title>
+<link>https://gokhan-c.github.io/bti-system/tr/TR350000260081.html</link>
+<guid isPermaLink="false">TR350000260081|84</guid>
+<pubDate>Sun, 06 Dec 2026 21:00:00 -0000</pubDate>
+<description>[TR] Türkiye (BTB) · 7 Aralık 2026 — Türk Gümrük Tarife Cetveli İzahnamesi’nin 8425 tarife pozisyonu açıklama notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6</description>
+</item>
 <item>
 <title>841510100000 — YAT VE TEKNELER İÇİN KLİMA SİSTEMİ</title>
 <link>https://gokhan-c.github.io/bti-system/tr/TR160000260051.html</link>
@@ -412,20 +426,6 @@
 <guid isPermaLink="false">TR350000260050|84</guid>
 <pubDate>Tue, 15 Sep 2026 21:00:00 -0000</pubDate>
 <description>[TR] Türkiye (BTB) · 16 Eylül 2026 — "Türk Gümrük Tarife Cetveli İzahnamesi’nin 8415 Tarife Pozisyonu Açıklama Notları, İzmir Yüksek Teknoloji Enstitüsü Mühendislik Fakültesi Makine Mühendisliğinin 26.06.2026 Tarihli Teknik Raporu, Bakanlığımız Gümrükler Ge…</description>
-</item>
-<item>
-<title>841582009000 — "Alindair marka ALN-FS-25 Model Hibrit Evaporatif Hava Soğutucu Cihaz. Harici evaporatif su soğ</title>
-<link>https://gokhan-c.github.io/bti-system/tr/TR350000260049.html</link>
-<guid isPermaLink="false">TR350000260049|84</guid>
-<pubDate>Tue, 15 Sep 2026 21:00:00 -0000</pubDate>
-<description>[TR] Türkiye (BTB) · 16 Eylül 2026 — "Türk Gümrük Tarife Cetveli İzahnamesi’nin 8415 Tarife Pozisyonu Açıklama Notları, İzmir Yüksek Teknoloji Enstitüsü Mühendislik Fakültesi Makine Mühendisliğinin 26.06.2026 Tarihli Teknik Raporu, Bakanlığımız Gümrükler Ge…</description>
-</item>
-<item>
-<title>84029000 — Moduli di scambio termico destinati a un Generatore di Vapore a Recupero di Calore (GVR/HRSG). I mo</title>
-<link>https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&amp;Lang=en&amp;reference=ITBTI2026-0611</link>
-<guid isPermaLink="false">ITBTI2026-0611|84</guid>
-<pubDate>Mon, 14 Sep 2026 21:00:00 -0000</pubDate>
-<description>[AB] Avrupa Birliği (EBTI) · 15 Eylül 2026 — Regole generali per l'interpretazione della nomenclatura combinata nn. 1 e 6; testo delle voci della nomenclaturacombinata 8402, 8402 90, 8402 90 00, 8402 90 00 00.Nota 2 B) Sezione XVI della NCNote esplicative del siste…</description>
 </item>
 </channel>
 </rss>
