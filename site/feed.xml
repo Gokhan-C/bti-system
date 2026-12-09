@@ -6,7 +6,14 @@
 <atom:link href="https://gokhan-c.github.io/bti-system/feed.xml" rel="self" type="application/rss+xml"/>
 <description>AB, ABD, Kanada ve Türkiye bağlayıcı tarife kararlarının günlük özeti.</description>
 <language>tr</language>
-<lastBuildDate>Tue, 08 Dec 2026 03:05:40 -0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 03:13:50 -0000</lastBuildDate>
+<item>
+<title>8 Aralık 2026 — 13 yeni tarife kararı (İNG 13)</title>
+<link>https://gokhan-c.github.io/bti-system/#g=2026-12-08</link>
+<guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-12-08</guid>
+<pubDate>Mon, 07 Dec 2026 21:00:00 -0000</pubDate>
+<description>En çok karar çıkan fasıllar: 63 Diğer hazır eşya, kullanılmış giysiler (5) · 39 Plastikler ve mamulleri (2) · 44 Ağaç ve ahşap eşya (1) · 72 Demir ve çelik (1) · 73 Demir veya çelikten eşya (1)</description>
+</item>
 <item>
 <title>7 Aralık 2026 — 11 yeni tarife kararı (İNG 6 · TR 5)</title>
 <link>https://gokhan-c.github.io/bti-system/#g=2026-12-07</link>
@@ -97,13 +104,6 @@
 <guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-23</guid>
 <pubDate>Sun, 22 Nov 2026 21:00:00 -0000</pubDate>
 <description>En çok karar çıkan fasıllar: 84 Makineler ve mekanik cihazlar (1)</description>
-</item>
-<item>
-<title>20 Kasım 2026 — 1 yeni tarife kararı (İNG 1)</title>
-<link>https://gokhan-c.github.io/bti-system/#g=2026-11-20</link>
-<guid isPermaLink="false">https://gokhan-c.github.io/bti-system/#g=2026-11-20</guid>
-<pubDate>Thu, 19 Nov 2026 21:00:00 -0000</pubDate>
-<description>En çok karar çıkan fasıllar: 85 Elektrikli makine ve cihazlar (1)</description>
 </item>
 </channel>
 </rss>
