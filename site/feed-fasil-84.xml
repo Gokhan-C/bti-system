@@ -6,7 +6,7 @@
 <atom:link href="https://gokhan-c.github.io/bti-system/feed-fasil-84.xml" rel="self" type="application/rss+xml"/>
 <description>Fasıl 84 (Makineler ve mekanik cihazlar) altındaki yeni tarife kararları.</description>
 <language>tr</language>
-<lastBuildDate>Wed, 09 Dec 2026 03:13:50 -0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:10:54 -0000</lastBuildDate>
 <item>
 <title>842541000000 — Lift QTY – 240SE. 4.000 kg'a kadar binek ve hafif ticari araçların alt bakım ve onarımı için ha</title>
 <link>https://gokhan-c.github.io/bti-system/tr/TR350000260082.html</link>
@@ -132,6 +132,13 @@
 <guid isPermaLink="false">SIBTI2026/0097|84</guid>
 <pubDate>Sat, 07 Nov 2026 21:00:00 -0000</pubDate>
 <description>[AB] Avrupa Birliği (EBTI) · 8 Kasım 2026 — Splošni pravili 1 in 6 za razlago kombinirane nomenklature;opomba 5 k XVI. oddelku;pojasnjevalne opombe HS k tarifni številki 8464 (I) (G).</description>
+</item>
+<item>
+<title>8484.90.00.00 — &amp;&amp;The product under review is the O-Ring &amp; Gasket A/C System Seal Kit (Four Seasons p/n 26851)</title>
+<link>https://ccp-pcc.cbsa-asfc.cloud-nuage.canada.ca/en/national-rulings/national-rulings-details/8000016559</link>
+<guid isPermaLink="false">8000016559|84</guid>
+<pubDate>Thu, 05 Nov 2026 21:00:00 -0000</pubDate>
+<description>[CAN] Kanada (CBSA) · 6 Kasım 2026 — &amp;&amp;Section 10 of the Customs Tariff directs that classification of imported goods shall be determined in accordance with the General Rules for the Interpretation of the Harmonized System and the Canadian Rules set out in …</description>
 </item>
 <item>
 <title>8415820099 — A portable air conditioning unit, 12,000 BTU that is used for cooling and 10,000 BTU used for hea</title>
@@ -419,13 +426,6 @@
 <guid isPermaLink="false">600016009|84</guid>
 <pubDate>Wed, 16 Sep 2026 21:00:00 -0000</pubDate>
 <description>[İNG] İngiltere (HMRC) · 17 Eylül 2026 — Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, Reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…</description>
-</item>
-<item>
-<title>841582009000 — ''Alindair marka ALN-HD-30 Model Hibrit Evaporatif Hava Soğutucu Cihaz. Harici evaporatif su so</title>
-<link>https://gokhan-c.github.io/bti-system/tr/TR350000260050.html</link>
-<guid isPermaLink="false">TR350000260050|84</guid>
-<pubDate>Tue, 15 Sep 2026 21:00:00 -0000</pubDate>
-<description>[TR] Türkiye (BTB) · 16 Eylül 2026 — "Türk Gümrük Tarife Cetveli İzahnamesi’nin 8415 Tarife Pozisyonu Açıklama Notları, İzmir Yüksek Teknoloji Enstitüsü Mühendislik Fakültesi Makine Mühendisliğinin 26.06.2026 Tarihli Teknik Raporu, Bakanlığımız Gümrükler Ge…</description>
 </item>
 </channel>
 </rss>
