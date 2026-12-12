@@ -1,17 +1,17 @@
 window.BTI_DATA = {
- "generated_at": "2026-12-11 06:12",
- "today": "2026-12-11",
- "today_tr": "11 Aralık 2026",
- "today_en": "11 December 2026",
+ "generated_at": "2026-12-12 06:09",
+ "today": "2026-12-12",
+ "today_tr": "12 Aralık 2026",
+ "today_en": "12 December 2026",
  "latest_date": "2026-12-11",
- "latest_is_today": true,
- "total_decisions": 7142,
+ "latest_is_today": false,
+ "total_decisions": 7146,
  "total_days": 199,
  "source_counts": {
   "eu": 5200,
   "us": 445,
   "ca": 66,
-  "uk": 981,
+  "uk": 985,
   "tr": 450
  },
  "chapters": [
@@ -112,9 +112,10 @@ window.BTI_DATA = {
    "date": "2026-12-11",
    "date_tr": "11 Aralık 2026",
    "date_en": "11 December 2026",
-   "count": 1,
+   "count": 5,
    "sources": [
-    "eu"
+    "eu",
+    "uk"
    ],
    "decisions": [
     {
@@ -134,6 +135,74 @@ window.BTI_DATA = {
      "gerekce_o": "",
      "lang": "",
      "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=ESBTIESBTI2026REN1589"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "2005998098",
+     "hs4": "2005",
+     "ref": "600017347",
+     "date": "2026-12-11",
+     "title": "The product is whole peeled water chestnuts (Eleocharis dulcis), preserved in water. The ingredients comprise of water chestnuts and water, with no added salt or preservatives. The water chestnuts are washed, peeled and blanched using hot water or steam at 85–95°C before being pa…",
+     "gerekce": "Classification has been determined in accordance with the following: - For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU E…",
+     "title_o": "The product is whole peeled water chestnuts (Eleocharis dulcis), preserved in water. The ingredients comprise of water chestnuts and water, with no added salt or preservatives. The water chestnuts are washed, peeled and blanched using hot water or steam at 85–95°C before being pa…",
+     "gerekce_o": "Classification has been determined in accordance with the following: - For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU E…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600017347"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "3924100011",
+     "hs4": "3924",
+     "ref": "600017305",
+     "date": "2026-12-11",
+     "title": "Soft grip nylon tongs. The tongs are made from stainless steel with a nylon (polyamide) covering on the gripping end. The tongs are used to cook and serve food. Consigned from China.",
+     "gerekce": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "title_o": "Soft grip nylon tongs. The tongs are made from stainless steel with a nylon (polyamide) covering on the gripping end. The tongs are used to cook and serve food. Consigned from China.",
+     "gerekce_o": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600017305"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "1212210000",
+     "hs4": "1212",
+     "ref": "600016975",
+     "date": "2026-12-11",
+     "title": "Individual sachets of frozen Arthrospira for human consumption. Each 20g sachet contains 100% raw biomass of microalgae Arthrospira, it is designed to be consumed as part of a daily diet for balanced nutrition and gut ecosystem support. Arthrospira is cultivated in closed-loop ph…",
+     "gerekce": "Classification has been determined in accordance with the following:- For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Ex…",
+     "title_o": "Individual sachets of frozen Arthrospira for human consumption. Each 20g sachet contains 100% raw biomass of microalgae Arthrospira, it is designed to be consumed as part of a daily diet for balanced nutrition and gut ecosystem support. Arthrospira is cultivated in closed-loop ph…",
+     "gerekce_o": "Classification has been determined in accordance with the following:- For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Ex…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600016975"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "8716909098",
+     "hs4": "8716",
+     "ref": "600016689",
+     "date": "2026-12-11",
+     "title": "A steel load restraint track, intended to be fitted within goods vehicles solely to provide attachment points for securing and restraining cargo during transit, without providing any structural strength or support to the vehicle body. Manufactured from wide steel coil, which is s…",
+     "gerekce": "Classification has been determined in accordance with the following: - For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU E…",
+     "title_o": "A steel load restraint track, intended to be fitted within goods vehicles solely to provide attachment points for securing and restraining cargo during transit, without providing any structural strength or support to the vehicle body. Manufactured from wide steel coil, which is s…",
+     "gerekce_o": "Classification has been determined in accordance with the following: - For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU E…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600016689"
     }
    ]
   },
