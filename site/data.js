@@ -1,17 +1,17 @@
 window.BTI_DATA = {
- "generated_at": "2026-12-14 06:19",
- "today": "2026-12-14",
- "today_tr": "14 Aralık 2026",
- "today_en": "14 December 2026",
+ "generated_at": "2026-12-15 08:07",
+ "today": "2026-12-15",
+ "today_tr": "15 Aralık 2026",
+ "today_en": "15 December 2026",
  "latest_date": "2026-12-14",
- "latest_is_today": true,
- "total_decisions": 7148,
+ "latest_is_today": false,
+ "total_decisions": 7154,
  "total_days": 200,
  "source_counts": {
   "eu": 5202,
   "us": 445,
   "ca": 66,
-  "uk": 985,
+  "uk": 991,
   "tr": 450
  },
  "chapters": [
@@ -112,9 +112,10 @@ window.BTI_DATA = {
    "date": "2026-12-14",
    "date_tr": "14 Aralık 2026",
    "date_en": "14 December 2026",
-   "count": 2,
+   "count": 8,
    "sources": [
-    "eu"
+    "eu",
+    "uk"
    ],
    "decisions": [
     {
@@ -136,6 +137,23 @@ window.BTI_DATA = {
      "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=SIBTI2026%2F0100"
     },
     {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "4015190000",
+     "hs4": "4015",
+     "ref": "600017226",
+     "date": "2026-12-14",
+     "title": "A pair of household cleaning gloves. They are pink gloves with a printed design around the cuffs. The gloves cover the whole hand and wrist. The main body of the glove is made from vulcanised natural Latex with a separate knitted, polyester cuff sewn on. The cuff is printed and c…",
+     "gerekce": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "title_o": "A pair of household cleaning gloves. They are pink gloves with a printed design around the cuffs. The gloves cover the whole hand and wrist. The main body of the glove is made from vulcanised natural Latex with a separate knitted, polyester cuff sewn on. The cuff is printed and c…",
+     "gerekce_o": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600017226"
+    },
+    {
      "source": "eu",
      "source_label": "Avrupa Birliği (EBTI)",
      "color": "#2E6BE6",
@@ -152,6 +170,91 @@ window.BTI_DATA = {
      "gerekce_o": "",
      "lang": "",
      "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=SIBTI2026%2F0101"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "4201000090",
+     "hs4": "4201",
+     "ref": "600017148",
+     "date": "2026-12-14",
+     "title": "Dog Coat Brown Canvas coat Made from polyester Featuring belly and neck straps, Velcro fastenings and a soft plush interior fabric Water Repellent Available in 7 sizes; 30-60cm",
+     "gerekce": "Classification has been determined in accordance with the following:- For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Ex…",
+     "title_o": "Dog Coat Brown Canvas coat Made from polyester Featuring belly and neck straps, Velcro fastenings and a soft plush interior fabric Water Repellent Available in 7 sizes; 30-60cm",
+     "gerekce_o": "Classification has been determined in accordance with the following:- For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Ex…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600017148"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "4016930090",
+     "hs4": "4016",
+     "ref": "600017138",
+     "date": "2026-12-14",
+     "title": "Natural rubber sealing rings, supplied in a pack of 6, designed as replacement airtight seals for clip-top preserve/storage jars. Suitable for jars with capacities of 500 ml, 1 litre and 2 litres. Orange in colour, with a total pack weight of approximately 90 g. The product page …",
+     "gerekce": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "title_o": "Natural rubber sealing rings, supplied in a pack of 6, designed as replacement airtight seals for clip-top preserve/storage jars. Suitable for jars with capacities of 500 ml, 1 litre and 2 litres. Orange in colour, with a total pack weight of approximately 90 g. The product page …",
+     "gerekce_o": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600017138"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "4803003900",
+     "hs4": "4803",
+     "ref": "600016978",
+     "date": "2026-12-14",
+     "title": "Rolls of single layer non woven material made of low hydroentangled wood pulp and other cellulose fibres, weighing more than 25gram per square meter. The product is imported in rolls exceeding 36cm on a core ready for processing into dispersible wet wipes.",
+     "gerekce": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, Reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "title_o": "Rolls of single layer non woven material made of low hydroentangled wood pulp and other cellulose fibres, weighing more than 25gram per square meter. The product is imported in rolls exceeding 36cm on a core ready for processing into dispersible wet wipes.",
+     "gerekce_o": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, Reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600016978"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "8543709099",
+     "hs4": "8543",
+     "ref": "600016799",
+     "date": "2026-12-14",
+     "title": "An HDMI to SDI video converter, designed to convert HDMI video signals to SD, HD, 2K, Ultra HD or 4K SDI output formats at rates up to 12G-SDI. The apparatus incorporates one HDMI 2.0 input and two automatically switching 12G-SDI outputs and includes an up-conversion function for…",
+     "gerekce": "Classification has been determined in accordance with the following: - For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU E…",
+     "title_o": "An HDMI to SDI video converter, designed to convert HDMI video signals to SD, HD, 2K, Ultra HD or 4K SDI output formats at rates up to 12G-SDI. The apparatus incorporates one HDMI 2.0 input and two automatically switching 12G-SDI outputs and includes an up-conversion function for…",
+     "gerekce_o": "Classification has been determined in accordance with the following: - For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU E…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600016799"
+    },
+    {
+     "source": "uk",
+     "source_label": "İngiltere (HMRC)",
+     "color": "#012169",
+     "flag": "🇬🇧",
+     "origin": "İngiltere",
+     "hs": "8471900000",
+     "hs4": "8471",
+     "ref": "600016450",
+     "date": "2026-12-14",
+     "title": "This is a continuous-motion optical film scanner used to convert developed cinematographic film into digital image and audio data for editing, restoration, colour grading, reframing and archival storage. It handles monochrome and colour print, negative, interpositive and interneg…",
+     "gerekce": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "title_o": "This is a continuous-motion optical film scanner used to convert developed cinematographic film into digital image and audio data for editing, restoration, colour grading, reframing and archival storage. It handles monochrome and colour print, negative, interpositive and interneg…",
+     "gerekce_o": "Classification has been determined in accordance with the following: For the purposes of determining the commodity codes within which goods most appropriately fall, reg 3 (1) of The Customs Tariff (Establishment) (EU Exi…",
+     "lang": "EN",
+     "url": "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/ruling/600016450"
     }
    ]
   },
