@@ -1,8 +1,8 @@
 window.BTI_DATA = {
- "generated_at": "2026-12-20 06:10",
- "today": "2026-12-20",
- "today_tr": "20 Aralık 2026",
- "today_en": "20 December 2026",
+ "generated_at": "2026-12-21 06:16",
+ "today": "2026-12-21",
+ "today_tr": "21 Aralık 2026",
+ "today_en": "21 December 2026",
  "latest_date": "2026-12-18",
  "latest_is_today": false,
  "total_decisions": 7258,
