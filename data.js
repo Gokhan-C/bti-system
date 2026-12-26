@@ -1,18 +1,18 @@
 window.BTI_DATA = {
- "generated_at": "2026-12-25 06:06",
- "today": "2026-12-25",
- "today_tr": "25 Aralık 2026",
- "today_en": "25 December 2026",
- "latest_date": "2026-12-24",
+ "generated_at": "2026-12-26 06:08",
+ "today": "2026-12-26",
+ "today_tr": "26 Aralık 2026",
+ "today_en": "26 December 2026",
+ "latest_date": "2026-12-25",
  "latest_is_today": false,
- "total_decisions": 7370,
- "total_days": 210,
+ "total_decisions": 7375,
+ "total_days": 211,
  "source_counts": {
   "eu": 5241,
   "us": 445,
   "ca": 78,
   "uk": 1141,
-  "tr": 465
+  "tr": 470
  },
  "chapters": [
   "02",
@@ -108,6 +108,102 @@ window.BTI_DATA = {
   "98"
  ],
  "days": [
+  {
+   "date": "2026-12-25",
+   "date_tr": "25 Aralık 2026",
+   "date_en": "25 December 2026",
+   "count": 5,
+   "sources": [
+    "tr"
+   ],
+   "decisions": [
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "903300900000",
+     "hs4": "9033",
+     "ref": "TR350000260089",
+     "date": "2026-12-25",
+     "title": "51005663, MP05583, Drager Mutil-Function Adapter. Anestezi cihazları, yoğun bakım ventilatörleri, hasta solunum devreleri (hortum setleri) ve gaz örnekleme (kapnografi/anestezik gaz ölçüm) hatları arasında güvenli bağlantı ve erişim noktası oluşturmak için kullanılmaktadır.",
+     "gerekce": "Türk Gümrük Tarife Cetveli İzahnamesi’nin 90. Fasıl, 9033 Tarife Pozisyonu Açıklama Notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6",
+     "title_o": "51005663, MP05583, Drager Mutil-Function Adapter. Anestezi cihazları, yoğun bakım ventilatörleri, hasta solunum devreleri (hortum setleri) ve gaz örnekleme (kapnografi/anestezik gaz ölçüm) hatları arasında güvenli bağlantı ve erişim noktası oluşturmak için kullanılmaktadır.",
+     "gerekce_o": "Türk Gümrük Tarife Cetveli İzahnamesi’nin 90. Fasıl, 9033 Tarife Pozisyonu Açıklama Notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1, 6",
+     "lang": "TR",
+     "url": "tr/TR350000260089.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "180690190000",
+     "hs4": "1806",
+     "ref": "TR060000260032",
+     "date": "2026-12-25",
+     "title": "BOLÇİ TWİST SÜTLÜ ANTEP FISTIK KADAYIF DOLGULU TOP 2,9KG (EC641) ORİJİNAL KARTON KUTUSU İÇİNDEKİ ŞEFFAF AMBALAJ İÇİNDE TEKLİ AMBALAJLANMIŞ ÇİKOLATALAR YAKLAŞIK 10-11 GR TOPLAMDA 2900GR AĞIRLIĞINDADIR.",
+     "gerekce": "GENEL YORUM KURALLARI 1. VE 6. MADDELERİ GÜMRÜK TARİFE CETVELİ İZAHNAMESİ 1806 TARİFE POZİSYONU AÇIKLAMA NOTLARI, ANKARA LABORATUVAR MÜDÜRLÜĞÜNÜN 14.12.2026 TARİHLİ 0626BTB1014 SAYILI ANALİZ RAPORU",
+     "title_o": "BOLÇİ TWİST SÜTLÜ ANTEP FISTIK KADAYIF DOLGULU TOP 2,9KG (EC641) ORİJİNAL KARTON KUTUSU İÇİNDEKİ ŞEFFAF AMBALAJ İÇİNDE TEKLİ AMBALAJLANMIŞ ÇİKOLATALAR YAKLAŞIK 10-11 GR TOPLAMDA 2900GR AĞIRLIĞINDADIR.",
+     "gerekce_o": "GENEL YORUM KURALLARI 1. VE 6. MADDELERİ GÜMRÜK TARİFE CETVELİ İZAHNAMESİ 1806 TARİFE POZİSYONU AÇIKLAMA NOTLARI, ANKARA LABORATUVAR MÜDÜRLÜĞÜNÜN 14.12.2026 TARİHLİ 0626BTB1014 SAYILI ANALİZ RAPORU",
+     "lang": "TR",
+     "url": "tr/TR060000260032.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "180690190000",
+     "hs4": "1806",
+     "ref": "TR060000260030",
+     "date": "2026-12-25",
+     "title": "BOLÇİ DİAMOND BEYAZ KUTU 215 GR (ECH374) 8 ÇEŞİT FARKLI DOLGULARLA VE FARKLI ŞEKİLLERDE HER BİRİ YAKLAŞIK 11-13 GR AĞIRLIĞINDA TEK LOKMALIK, ORİJİNAL KUTUSU İÇİNDE KUTUSUYLA BİRLİKTE 427 GR AĞIRLIĞINDADIR.",
+     "gerekce": "TARİFE GENEL YORUM KURALLARI 1. VE 6. MADDELERİ GÜMRÜK TARİFE CETVELİ İZAHNAMESİ 1806 POZİSYONU AÇIKLAMA NOTLARI, ANKARA LABORATUVAR MÜDÜRLÜĞÜNÜN 14.12.2026 TARİHLİ 0626BTB1015 SAYILI ANALİZ RAPORU",
+     "title_o": "BOLÇİ DİAMOND BEYAZ KUTU 215 GR (ECH374) 8 ÇEŞİT FARKLI DOLGULARLA VE FARKLI ŞEKİLLERDE HER BİRİ YAKLAŞIK 11-13 GR AĞIRLIĞINDA TEK LOKMALIK, ORİJİNAL KUTUSU İÇİNDE KUTUSUYLA BİRLİKTE 427 GR AĞIRLIĞINDADIR.",
+     "gerekce_o": "TARİFE GENEL YORUM KURALLARI 1. VE 6. MADDELERİ GÜMRÜK TARİFE CETVELİ İZAHNAMESİ 1806 POZİSYONU AÇIKLAMA NOTLARI, ANKARA LABORATUVAR MÜDÜRLÜĞÜNÜN 14.12.2026 TARİHLİ 0626BTB1015 SAYILI ANALİZ RAPORU",
+     "lang": "TR",
+     "url": "tr/TR060000260030.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "843360000000",
+     "hs4": "8433",
+     "ref": "TR350000260090",
+     "date": "2026-12-25",
+     "title": "Moba marka, Omnia XF2-330 model Fully Automatic Egg Grading And Packing Machine. Saatte 330 adet koliyi, 120.000 adet yumurtayı tekil olarak (birbirine değdirmeden) işleyen, yüksek hijyen standartlarına sahip; içerisinde bulunan kamera ve sensör sayesinde yumurtaları ağırlıkların…",
+     "gerekce": "Türk Gümrük Tarife Cetveli İzahnamesi’nin 16.Bölüm Notu, 8433 tarife pozisyonu açıklama notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1,3-b, 6",
+     "title_o": "Moba marka, Omnia XF2-330 model Fully Automatic Egg Grading And Packing Machine. Saatte 330 adet koliyi, 120.000 adet yumurtayı tekil olarak (birbirine değdirmeden) işleyen, yüksek hijyen standartlarına sahip; içerisinde bulunan kamera ve sensör sayesinde yumurtaları ağırlıkların…",
+     "gerekce_o": "Türk Gümrük Tarife Cetveli İzahnamesi’nin 16.Bölüm Notu, 8433 tarife pozisyonu açıklama notları, Tarifenin Yorumuna İlişkin Genel Kurallar 1,3-b, 6",
+     "lang": "TR",
+     "url": "tr/TR350000260090.html"
+    },
+    {
+     "source": "tr",
+     "source_label": "Türkiye (BTB)",
+     "color": "#E30A17",
+     "flag": "🇹🇷",
+     "origin": "Türkiye",
+     "hs": "180631000000",
+     "hs4": "1806",
+     "ref": "TR060000260031",
+     "date": "2026-12-25",
+     "title": "BOLÇİ DUBAİ ÇİKOLATA FISTIKLI KADAYIF DOLGULU SÜTLÜ 16 GR. FLOWPACK ÇİKOLATA 500 GR (QUADRO) (EC630) ORİJİNAL KARTON KUTUSU İÇİNDE KUTUSUYLA BİRLİKTE 516 GR AMBALAJ İÇİNDE TEKLİ AMBALAJLARIN GRAMI YAKLAŞIK 16 GR AĞIRLIĞINDADIR.",
+     "gerekce": "GENEL YORUM KURALLARI 1. VE 6. MADDELERİ GÜMRÜK TARİFE CETVELİ İZAHNAMESİ 1806 TARİFE POZİSYONU AÇIKLAMA NOTLARI, ANKARA LABORATUVAR MÜDÜRLÜĞÜNÜN 14.12.2026 TARİHLİ 0626BTB1016 SAYILI ANALİZ RAPORU",
+     "title_o": "BOLÇİ DUBAİ ÇİKOLATA FISTIKLI KADAYIF DOLGULU SÜTLÜ 16 GR. FLOWPACK ÇİKOLATA 500 GR (QUADRO) (EC630) ORİJİNAL KARTON KUTUSU İÇİNDE KUTUSUYLA BİRLİKTE 516 GR AMBALAJ İÇİNDE TEKLİ AMBALAJLARIN GRAMI YAKLAŞIK 16 GR AĞIRLIĞINDADIR.",
+     "gerekce_o": "GENEL YORUM KURALLARI 1. VE 6. MADDELERİ GÜMRÜK TARİFE CETVELİ İZAHNAMESİ 1806 TARİFE POZİSYONU AÇIKLAMA NOTLARI, ANKARA LABORATUVAR MÜDÜRLÜĞÜNÜN 14.12.2026 TARİHLİ 0626BTB1016 SAYILI ANALİZ RAPORU",
+     "lang": "TR",
+     "url": "tr/TR060000260031.html"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "date_tr": "24 Aralık 2026",
