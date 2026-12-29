@@ -1,14 +1,14 @@
 window.BTI_DATA = {
- "generated_at": "2026-12-28 06:07",
- "today": "2026-12-28",
- "today_tr": "28 Aralık 2026",
- "today_en": "28 December 2026",
- "latest_date": "2026-12-25",
- "latest_is_today": false,
- "total_decisions": 7375,
- "total_days": 211,
+ "generated_at": "2026-12-29 08:11",
+ "today": "2026-12-29",
+ "today_tr": "29 Aralık 2026",
+ "today_en": "29 December 2026",
+ "latest_date": "2026-12-29",
+ "latest_is_today": true,
+ "total_decisions": 7377,
+ "total_days": 212,
  "source_counts": {
-  "eu": 5241,
+  "eu": 5243,
   "us": 445,
   "ca": 78,
   "uk": 1141,
@@ -108,6 +108,53 @@ window.BTI_DATA = {
   "98"
  ],
  "days": [
+  {
+   "date": "2026-12-29",
+   "date_tr": "29 Aralık 2026",
+   "date_en": "29 December 2026",
+   "count": 2,
+   "sources": [
+    "eu"
+   ],
+   "decisions": [
+    {
+     "source": "eu",
+     "source_label": "Avrupa Birliği (EBTI)",
+     "color": "#2E6BE6",
+     "flag": "🇫🇮",
+     "origin": "Finlandiya",
+     "hs": "84029000",
+     "hs4": "8402",
+     "ref": "FIBTIFI001210-2026-BTI122",
+     "date": "2026-12-29",
+     "date_issue": "2026-12-28",
+     "title": "Höyrykattilaan tuleva suuri teräslevy. Järjestelmä muuntaa sähköenergiaa lämpöenergiaksi ja varastoi lämmön näihin levyihin. Levyjen kuumennukseen hyödynnetään sähkömarkkinoiden edulliset tunnit ja levyihin varastoitu energia voidaan hyödyntää lämpönä tai höyrynä kalliimman sähkö…",
+     "gerekce": "Yhdistetyn nimikkeistön yleiset tulkintasäännöt 1 ja 6.Nimikkeen 8402 teksti ja sen alanimikkeiden tekstit.(Yhdistetty nimikkeistö, komission täytäntöönpanoasetus (EU) 2025/1926, julkaisupäivä 31.10.2025, Euroopan unioni…",
+     "title_o": "",
+     "gerekce_o": "",
+     "lang": "",
+     "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=FIBTIFI001210-2026-BTI122"
+    },
+    {
+     "source": "eu",
+     "source_label": "Avrupa Birliği (EBTI)",
+     "color": "#2E6BE6",
+     "flag": "🇸🇮",
+     "origin": "Slovenya",
+     "hs": "84649000",
+     "hs4": "8464",
+     "ref": "SIBTI2026/0102",
+     "date": "2026-12-29",
+     "date_issue": "2026-12-14",
+     "title": "Stroj za razrez večplastnih keramičnih plošč.Stroj reže s pomočjo noža pravokotne oblike, ki je izdelan iz kovinskega karbida (karbidne trdine). Stroj dimenzij 2020 x 1250 x 1090 mm in mase 510 kg, ki med svojim delovanjem vse funkcije opravlja popolnoma avtomatsko, razreže plošč…",
+     "gerekce": "Splošni pravili 1 in 6 za razlago kombinirane nomenklature;opomba 5 k XVI. oddelku;pojasnjevalne opombe HS k tarifni številki 8464 (I) (G).",
+     "title_o": "",
+     "gerekce_o": "",
+     "lang": "",
+     "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=SIBTI2026%2F0102"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "date_tr": "25 Aralık 2026",
