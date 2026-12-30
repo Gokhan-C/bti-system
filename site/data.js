@@ -1,14 +1,14 @@
 window.BTI_DATA = {
- "generated_at": "2026-12-29 08:11",
- "today": "2026-12-29",
- "today_tr": "29 Aralık 2026",
- "today_en": "29 December 2026",
- "latest_date": "2026-12-29",
+ "generated_at": "2026-12-30 12:33",
+ "today": "2026-12-30",
+ "today_tr": "30 Aralık 2026",
+ "today_en": "30 December 2026",
+ "latest_date": "2026-12-30",
  "latest_is_today": true,
- "total_decisions": 7377,
- "total_days": 212,
+ "total_decisions": 7380,
+ "total_days": 213,
  "source_counts": {
-  "eu": 5243,
+  "eu": 5246,
   "us": 445,
   "ca": 78,
   "uk": 1141,
@@ -108,6 +108,71 @@ window.BTI_DATA = {
   "98"
  ],
  "days": [
+  {
+   "date": "2026-12-30",
+   "date_tr": "30 Aralık 2026",
+   "date_en": "30 December 2026",
+   "count": 3,
+   "sources": [
+    "eu"
+   ],
+   "decisions": [
+    {
+     "source": "eu",
+     "source_label": "Avrupa Birliği (EBTI)",
+     "color": "#2E6BE6",
+     "flag": "🇱🇻",
+     "origin": "Letonya",
+     "hs": "85176200",
+     "hs4": "8517",
+     "ref": "LVBTILV009999-2026-BTI49",
+     "date": "2026-12-30",
+     "date_issue": "2026-08-13",
+     "title": "Raiduztvērēja SFP modulis korpusā ar RJ45 vai SC saskarni. Paredzēts elektrisko un optisko signālu saņemšanai, konvertēšanai un nosūtīšanai attālumā līdz 100 m vai 3 km.",
+     "gerekce": "Klasifikācija noteikta, ievērojot Kombinētās nomenklatūras (KN) 1. un 6. vispārīgo interpretācijas noteikumu, kāarī KN kodu 8517 un 8517 62 00 aprakstu.",
+     "title_o": "",
+     "gerekce_o": "",
+     "lang": "",
+     "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=LVBTILV009999-2026-BTI49"
+    },
+    {
+     "source": "eu",
+     "source_label": "Avrupa Birliği (EBTI)",
+     "color": "#2E6BE6",
+     "flag": "🇱🇻",
+     "origin": "Letonya",
+     "hs": "85044095",
+     "hs4": "8504",
+     "ref": "LVBTILV009999-2026-BTI50",
+     "date": "2026-12-30",
+     "date_issue": "2026-08-13",
+     "title": "Elektriskās stāvas jeb statiskais pārveidotājs (PoE sadalītājs) korpusā ar vienu RJ45 kontaktligzdu (strāvas, datu ievades (PoE in) ligzda), kā arī divus līdzstrāvas un datu izvades kabeļus, kas aprīkoti ar kontaktdakšām. Pārveidotājs ir aprīkots arī ar statusa indikatoru. Pārvei…",
+     "gerekce": "Klasifikācija noteikta, ievērojot Kombinētās nomenklatūras (KN) 1. un 6. vispārīgo interpretācijas noteikumu, XVIsadaļas 3. piezīmi, kā arī KN kodu 8504, 8504 40, 8504 40 95 un TARIC koda 8504 40 95 90 aprakstu.",
+     "title_o": "",
+     "gerekce_o": "",
+     "lang": "",
+     "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=LVBTILV009999-2026-BTI50"
+    },
+    {
+     "source": "eu",
+     "source_label": "Avrupa Birliği (EBTI)",
+     "color": "#2E6BE6",
+     "flag": "🇱🇻",
+     "origin": "Letonya",
+     "hs": "85176200",
+     "hs4": "8517",
+     "ref": "LVBTILV009999-2026-BTI51",
+     "date": "2026-12-30",
+     "date_issue": "2026-08-13",
+     "title": "Sakaru ierīce jeb PoE komutators (PoE switch) korpusā, kas ietver divas RJ45 saskarnes, kas atbalsta 100/1000 Mb/s datu pārraidi, līdzstrāvas ieejas ligzdu. Ieejas strāva: 48-52 V, izejas strāva: 24 V. Ierīce aprīkota ar LED indikatoriem un var ietvert zemējumu.Ierīces izmēri: 85…",
+     "gerekce": "Klasifikācija noteikta, ievērojot Kombinētās nomenklatūras (KN) 1. un 6. vispārīgo interpretācijas noteikumu, XVIsadaļas 3. piezīmi, Harmonizētās preču aprakstīšanas un kodēšanas sistēmas skaidrojumu pozīcijai 8517 II da…",
+     "title_o": "",
+     "gerekce_o": "",
+     "lang": "",
+     "url": "https://ec.europa.eu/taxation_customs/dds2/ebti/ebti_details.jsp?showHeader=false&Lang=en&reference=LVBTILV009999-2026-BTI51"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "date_tr": "29 Aralık 2026",
